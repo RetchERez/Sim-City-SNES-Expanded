@@ -85,3 +85,6 @@ Cleaner power costs more per unit of power
 - **Testing**; tested in Mesen; not yet tested on real hardware or flash carts
 - No ROMs are included
 
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
